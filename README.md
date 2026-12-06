@@ -5,7 +5,7 @@
 
 - 👍 Proficient in front-end technologies like Angular and React.
 
-- 🌱 I’m currently working on improving my skills in Next.js, Node.js, and Docker.
+- 🌱 I’m currently learning Java.
 
 - 👯 I’m looking to collaborate on React and Angular
 
